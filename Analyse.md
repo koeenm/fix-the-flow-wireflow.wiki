@@ -7,7 +7,7 @@ De gebruikers van de site willen weten wat voor initiatieven er in de buurt zijn
 
 Dit wil ik maken door bovenaan een knop te maken, die voor iedereen duidelijk is. Ik wil een optie maken waar je voor hulp kan zoeken, en dan als eerste de optie maken voor een stappenplan over hoe je jezelf kan aanmelden voor een initiatief. 
 
-User Story: Als bewoner van de Amsterdam Zuid wil ik een stappenplan zodat ik begrijp hoe ik me kan aanmelden bij een initiatief.
+User Story: Als bezoeker wil ik een stappenplan zodat ik begrijp hoe ik me kan aanmelden bij een initiatief.
 
 ## Definitions of done
 
